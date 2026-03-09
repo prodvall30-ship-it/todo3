@@ -6688,5 +6688,8 @@
         "url": "https://github.com/sponsors/colinhacks"
       }
     }
+  },
+  "dependencies": {
+    "@vercel/analytics": "^1.6.1"
   }
 }
